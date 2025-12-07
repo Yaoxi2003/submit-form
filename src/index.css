@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  /* font */
+  --font-primary: "Karla", sans-serif;
+  /* Sizes */
+  --text-h1: 32px;
+  --text-label: 18px;
+  --text-body: 16px;
+
+  /* Color */
+  --color-mainHover: #2A4144;
+  --color-btnBg: #0C7D69;
+  --color-text: #86A2A5;
+  --color-bg: #E0F1E8;
+  --color-warning: #D73C3C;
+
+  /* Spacing */
+  --spacing-maxContent: 768px;
+}
+
+/*========== Typography ===========*/
+
+body {
+  color: var(--color-mainHover);
+  font-family: var(--font-primary);
+  font-size: var(--font-body);
+  line-height: 1.5;
+  background: var(--color-bg);
+
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--color-mainHover);
+  font-size: var(--text-h1);
+}
+
+
+
+@layer components {
+    /* btn */
+    .primary-btn {
+      @apply bg-btnBg rounded-lg py-2 text-white transition-colors duration-300 cursor-pointer
+    }
+    .primary-btn:hover {
+      @apply bg-mainHover
+    }
+
+    .input {
+      @apply mt-2 rounded-lg border border-text py-2 px-4 transition-colors duration-300 cursor-pointer
+    }
+    .input:hover, .input:focus {
+      @apply border-btnBg ring-1 ring-btnBg;
+    }
+
+    .border-warning {
+        border-color: var(--color-warning) !important;
+    }
+
+}
+
+
+

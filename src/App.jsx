@@ -1,0 +1,11 @@
+import Form from './components/Form'
+
+export default function App() {
+
+  return (
+    <main className="w-full overflow-hidden">
+      <Form />
+    </main>
+  )
+}
+
